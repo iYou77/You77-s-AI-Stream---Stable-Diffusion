@@ -1,0 +1,9 @@
+# D\acute{e}pendances g\acute{e}n\acute{e}r\acute{e}es
+/node_modules
+
+# R\acute{e}sultats de la compilation (build)
+/build
+
+# Fichiers de configuration sensibles ou temporaires
+.env
+.DS_Store

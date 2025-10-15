@@ -1,0 +1,11 @@
+name,prompt,negative_prompt
+Anime,"anime style, sharp lines, colorful art","lowres, bad anatomy"
+Cyberpunk,"cyberpunk city, neon lights, futuristic","blurry, dull colors"
+Oil Painting,"oil painting, thick brush strokes, textured canvas","digital artifacts"
+Photorealistic,"8k resolution, highly detailed, sharp focus","cartoon, fake lighting"
+Fantasy,"fantasy world, dragons, magic atmosphere","boring, flat"
+GTA Style,"rockstar art, GTA 5 render, urban environment","low quality, off-style"
+Pixar,"pixar style, 3d animation, friendly lighting","realistic, dark mood"
+Studio Portrait,"studio lighting, shallow depth of field, detailed skin","messy background, low detail"
+Vaporwave,"vaporwave, synthwave colors, 80s neon","modern photo style"
+Concept Art,"concept art, artstation, professional design","simple, unfinished"

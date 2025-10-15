@@ -1,0 +1,136 @@
+/* Base container styling */
+.realtime-txt2img-container {
+    padding: 40px 20px;
+    max-width: 800px; /* Slightly narrower than A1111 for focus */
+    margin: 40px auto;
+    text-align: center;
+    background: linear-gradient(145deg, #1a1a2e, #16213e); /* Dark, futuristic gradient */
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 0 5px rgba(97, 218, 251, 0.1); /* Subtle glow */
+    color: #e0e0e0; /* Lighter text for contrast */
+    font-family: "Inter", sans-serif; /* Modern font */
+    border: 1px solid #3a3a5a; /* Subtle border */
+}
+
+/* Titles and Descriptions */
+.realtime-txt2img-title {
+    color: #61dafb; /* Vibrant blue */
+    font-size: 2.5em;
+    margin-bottom: 15px;
+    text-shadow: 0 0 10px rgba(97, 218, 251, 0.5);
+    letter-spacing: 1px;
+}
+
+.realtime-txt2img-description {
+    font-size: 1.1em;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color: #c0c0c0;
+}
+
+/* Input section */
+.input-section {
+    margin-bottom: 30px;
+}
+
+.input-label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 1.1em;
+    color: #aaffaa; /* Green for labels */
+    font-weight: bold;
+}
+
+.prompt-textarea {
+    width: calc(100% - 20px); /* Account for padding */
+    padding: 15px;
+    border: 1px solid #4a4a6a;
+    border-radius: 8px;
+    background: #1f1f3f;
+    color: #e0e0e0;
+    font-size: 1em;
+    resize: vertical;
+    min-height: 100px;
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.3);
+    font-family: inherit; /* Inherit font from parent */
+}
+
+.prompt-textarea:focus {
+    outline: none;
+    border-color: #61dafb;
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.5), 0 0 8px rgba(97, 218, 251, 0.4);
+}
+
+/* Generate Button */
+.generate-button-realtime {
+    display: block;
+    width: 100%;
+    padding: 18px 25px;
+    background: linear-gradient(90deg, #007bff, #61dafb); /* Blue gradient */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.5em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    margin-top: 30px;
+    box-shadow: 0 5px 15px rgba(0, 123, 255, 0.4);
+}
+
+.generate-button-realtime:hover:not(:disabled) {
+    background: linear-gradient(90deg, #0056b3, #4CAF50); /* Darker blue to green on hover */
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 123, 255, 0.6);
+}
+
+.generate-button-realtime:active {
+    transform: translateY(1px);
+}
+
+.generate-button-realtime:disabled {
+    background: #555;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* Messages (Error/Loading) */
+.error-message {
+    color: #ff6347; /* Tomato red */
+    margin-top: 25px;
+    font-size: 1.1em;
+    text-align: center;
+    font-weight: bold;
+}
+
+.loading-message {
+    color: #61dafb; /* React blue */
+    margin-top: 25px;
+    font-size: 1.1em;
+    text-align: center;
+}
+
+/* Generated Image Display */
+.generated-image-display {
+    margin-top: 40px;
+    padding: 30px;
+    border: 1px solid #4CAF50; /* Green border */
+    border-radius: 12px;
+    background: linear-gradient(145deg, #1f1f3f, #2a2a4a);
+    box-shadow: 0 5px 20px rgba(76, 175, 80, 0.3); /* Subtle green glow */
+}
+
+.generated-image-title {
+    color: #4CAF50; /* Green title */
+    margin-bottom: 20px;
+    font-size: 2em;
+    text-shadow: 0 0 8px rgba(76, 175, 80, 0.4);
+}
+
+.generated-image {
+    max-width: 100%;
+    height: auto;
+    border: 3px solid #61dafb; /* Blue border */
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(97, 218, 251, 0.5); /* Blue glow */
+}

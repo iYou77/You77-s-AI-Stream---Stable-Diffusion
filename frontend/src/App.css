@@ -1,0 +1,57 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  /* ORIGINAL: min-height: 100vh; <-- This was the problem */
+  min-height: 80px; /* NEW: Give it a fixed height like 80px, or use 'auto' */
+  padding: 10px 20px; /* Add some padding to make it look nicer */
+  display: flex;
+  flex-direction: column;
+  /* ORIGINAL: align-items: center; justify-content: center; */
+  /* NEW: Use flexbox for horizontal alignment in a header, and push items to ends */
+  align-items: flex-start; /* Align header content to the left/start */
+  justify-content: space-between; /* Space out the title and buttons */
+  font-size: calc(10px + 2vmin);
+  color: white;
+  width: 100%; /* Make sure it spans the full width */
+  box-sizing: border-box; /* Include padding in the total width/height */
+}
+
+/* Add a basic style for your main content area so it's visible */
+.App main {
+  padding: 20px; /* Add padding around your main content */
+  background-color: #333; /* Darker background for contrast */
+  color: white;
+  min-height: calc(100vh - 80px); /* Fill remaining height, adjusting for header */
+  display: flex; /* Make main a flex container */
+  flex-direction: column; /* Stack content vertically */
+  align-items: center; /* Center content horizontally */
+  justify-content: flex-start; /* Start content from the top */
+}
+
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

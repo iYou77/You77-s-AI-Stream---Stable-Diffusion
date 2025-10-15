@@ -1,0 +1,5 @@
+# Fichier de secrets
+.env
+
+# Dossiers d'environnement Python
+/venv

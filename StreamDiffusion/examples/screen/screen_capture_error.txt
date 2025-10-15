@@ -1,0 +1,15 @@
+python: can't open file 'C:\\Users\\Rywen 9\\Documents\\WORK\\1ere IEM\\2024-2025\\Stage\\Project - FULL STAGE\\streamdiffusion\\examples\\screen\\examples\\screen\\main.py': [Errno 2] No such file or directory
+Traceback (most recent call last):
+  File "C:\Users\Rywen 9\Documents\WORK\1ere IEM\2024-2025\Stage\Project - FULL STAGE\streamdiffusion\examples\screen\main.py", line 61, in <module>
+    app.run(host="0.0.0.0", port=5001)
+  File "C:\Users\Rywen 9\AppData\Local\Programs\Python\Python310\lib\site-packages\flask\app.py", line 662, in run
+    run_simple(t.cast(str, host), port, self, **options)
+  File "C:\Users\Rywen 9\AppData\Local\Programs\Python\Python310\lib\site-packages\werkzeug\serving.py", line 1093, in run_simple
+    srv = make_server(
+  File "C:\Users\Rywen 9\AppData\Local\Programs\Python\Python310\lib\site-packages\werkzeug\serving.py", line 930, in make_server
+    return ThreadedWSGIServer(
+  File "C:\Users\Rywen 9\AppData\Local\Programs\Python\Python310\lib\site-packages\werkzeug\serving.py", line 792, in __init__
+    self.socket = socket.fromfd(fd, address_family, socket.SOCK_STREAM)
+  File "C:\Users\Rywen 9\AppData\Local\Programs\Python\Python310\lib\socket.py", line 545, in fromfd
+    nfd = dup(fd)
+OSError: [WinError 10038] An operation was attempted on something that is not a socket
