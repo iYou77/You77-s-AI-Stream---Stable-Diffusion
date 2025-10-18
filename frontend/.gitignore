@@ -1,9 +1,23 @@
-# D\acute{e}pendances g\acute{e}n\acute{e}r\acute{e}es
-/node_modules
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
-# R\acute{e}sultats de la compilation (build)
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# production
 /build
 
-# Fichiers de configuration sensibles ou temporaires
-.env
+# misc
 .DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

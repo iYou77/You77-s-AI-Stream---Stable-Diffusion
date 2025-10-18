@@ -1,0 +1,41 @@
+# Node.js
+node_modules/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pkl
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+venv/
+.venv/
+env/
+*.log
+
+# React build
+build/
+dist/
+
+# Stable Diffusion + Stream Diffusion
+models/
+outputs/
+logs/
+*.bat
+engines/
+*.tflite
+*.pb
+*.pt
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Misc
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
